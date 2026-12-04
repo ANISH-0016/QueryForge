@@ -1,0 +1,219 @@
+word,popularity,category,description,language,framework,tags
+react,9840,developer,A JavaScript library for building component-based user interfaces.,JavaScript,React,library
+request,9730,developer,The Fetch API object describing an HTTP request.,JavaScript,Fetch API,api
+research,9620,academic,A systematic investigation designed to produce new knowledge.,,,
+return,9510,developer,Exit a function and send a value back to its caller.,Python,,terminology
+read,9370,general,Interpret written words or symbols.,,,
+resource,9190,general,A supply or asset available for use.,,,
+response,9040,developer,The Fetch API object containing an HTTP response.,JavaScript,Fetch API,api
+reason,8910,general,A basis for a conclusion or decision.,,,
+reduce,8790,developer,Combine array elements into an accumulated result.,JavaScript,,terminology
+reactor,8620,academic,A system in which a controlled reaction takes place.,,,
+regression,8460,academic,A method for modeling a response variable using predictors.,,,
+render,8310,developer,Render a Django template with context into an HTTP response.,Python,Django,api
+recursion,8190,academic,A method that solves a problem through smaller instances of itself.,,,
+reference,8080,general,A mention or source used to identify something.,,,
+replay,7860,general,Play a recording or sequence of events again.,,,
+readfile,7830,developer,Node.js fs.readFile reads file contents asynchronously.,JavaScript,Node.js,api
+realloc,7490,developer,Resize a previously allocated block of memory.,C,,terminology
+regex,7450,developer,A pattern that describes a set of matching strings.,Python,re,api
+redirect,7320,developer,Return an HTTP redirect response to another URL.,Python,Django,api
+require,7280,developer,Load a CommonJS module by its identifier.,JavaScript,Node.js,api
+ref,7260,developer,Create a reactive reference to a value.,JavaScript,Vue,api
+reactive,7120,developer,Wrap an object in a reactive proxy.,JavaScript,Vue,api
+readonly,7070,developer,Mark a TypeScript property as read-only during type checking.,TypeScript,,terminology
+record,7050,developer,Map a set of keys to a single value type with TypeScript Record.,TypeScript,,terminology
+render_template,6970,developer,Render a Jinja template with supplied context values.,Python,Flask,api
+readdir,6940,developer,Read the names of entries in a directory.,JavaScript,Node.js,api
+reversed,6870,developer,Return a reverse iterator over a reversible sequence.,Python,,terminology
+reduceat,6830,developer,Perform local reductions at specified array indices.,Python,NumPy,api
+read_csv,6760,developer,Read comma-separated records into a DataFrame.,Python,pandas,api
+reindex,6670,developer,Align a DataFrame or Series to a new index.,Python,pandas,api
+relativity,6620,academic,A theory connecting observations of space and time.,,,
+resonance,6590,academic,Enhanced oscillation in a system driven near a natural frequency.,,,
+replication,6550,academic,Repeat an investigation to test whether its findings hold.,,,
+reproducibility,6500,academic,The ability to obtain consistent results using the same data and methods.,,,
+reactivity,6450,academic,A measure of a system’s tendency to undergo a reaction.,,,
+realism,6410,academic,An approach that treats an external reality as independent of perception.,,,
+relation,6360,academic,A set of ordered tuples describing associations among elements.,,,
+recursive,6300,developer,Describes a definition or algorithm that refers to itself.,Python,,terminology
+resample,6230,developer,Change the time frequency of a time-indexed dataset.,Python,pandas,api
+replace,6120,developer,Return a string with occurrences of one substring replaced.,Python,,terminology
+reset_index,6090,developer,Restore the default integer index of a DataFrame.,Python,pandas,api
+repr,6050,developer,Return an object’s developer-facing string representation.,Python,,terminology
+repeat,6020,developer,Repeat the elements of an array along an axis.,Python,NumPy,api
+refraction,5980,academic,The change in wave direction when its speed changes across a boundary.,,,
+relaxation,5570,academic,The return of a disturbed system toward equilibrium.,,,
+reaction,5500,academic,A process that transforms starting materials into products.,,,
+residue,5180,academic,The coefficient of the inverse first-power term in a Laurent series.,,,
+search,9530,general,Look for an item within a collection.,,,
+service,9290,general,Work performed to meet a need.,,,
+select,9010,developer,Retrieve rows and columns from a database.,SQL,,terminology
+selection,8330,academic,The process of choosing observations or alternatives.,,,
+setState,8020,developer,Queue a React class component state update.,JavaScript,React,api
+settimeout,7970,developer,Schedule a callback after a specified delay.,JavaScript,Web API,api
+setinterval,7710,developer,Schedule a callback to run repeatedly at a given interval.,JavaScript,Web API,api
+series,7480,developer,A one-dimensional labeled array in pandas.,Python,pandas,api
+serialize,7440,developer,Encode data into a representation for storage or transport.,Python,,terminology
+semaphore,7140,developer,Limit concurrent access to a resource.,Python,asyncio,api
+application,9420,general,A practical use of an idea or tool.,,,
+apple,9210,general,The fruit of an apple tree.,,,
+apply,8750,developer,Apply a function along an axis of a DataFrame.,Python,pandas,api
+append,8610,developer,Add one item to the end of a Python list.,Python,,terminology
+appreciate,8350,general,Recognize the value or significance of something.,,,
+approximation,8000,academic,A value or representation close to a target.,,,
+api,8530,developer,An interface through which software components communicate.,,,terminology
+array,9040,developer,Create an array from compatible input data.,Python,NumPy,api
+arraylist,7190,developer,A resizable array implementation in the Java collections framework.,Java,,terminology
+arraymap,6320,developer,A compact Android mapping from keys to values.,Java,Android,api
+arraybuffer,7520,developer,A fixed-length or resizable buffer of raw binary data.,JavaScript,,terminology
+async,8750,developer,Declare an asynchronous function.,Python,asyncio,api
+asynclocalstorage,6220,developer,Track state across asynchronous operations in Node.js.,JavaScript,Node.js,api
+await,8680,developer,Suspend a coroutine until an awaitable produces its result.,Python,asyncio,api
+algorithm,9130,academic,A finite procedure for solving a class of problems.,,,
+algebra,8470,academic,The study of mathematical symbols and their relationships.,,,
+analysis,9180,academic,Systematic examination of a subject or collection of data.,,,
+analogy,7200,academic,A comparison based on a shared relationship or structure.,,,
+analyze,7680,developer,Collect statistics about the contents of database tables.,SQL,PostgreSQL,api
+binary,8200,academic,A representation or choice involving two alternatives.,,,
+bin,5600,developer,Convert an integer to a binary string.,Python,,terminology
+bool,6800,developer,Convert a value to a Boolean.,Python,,terminology
+buffer,7890,developer,Represent and manipulate binary data.,JavaScript,Node.js,api
+cache,8510,developer,Apply an unbounded memoization decorator to a function.,Python,functools,api
+callback,7930,developer,A function passed to other code for later invocation.,JavaScript,,terminology
+calculus,8270,academic,The study of change and accumulation using derivatives and integrals.,,,
+class,9120,developer,Define a new type with attributes and methods.,Python,,terminology
+classification,7930,academic,Assign observations to categories using defined criteria.,,,
+cluster,7540,academic,A group of observations with similar characteristics.,,,
+computed,7910,developer,Define a cached reactive value derived from other reactive state.,JavaScript,Vue,api
+component,8160,developer,An encapsulated unit of interface structure and behavior.,JavaScript,React,api
+compile,7510,developer,Translate source text into a Python code object.,Python,,terminology
+complexity,8250,academic,The resource requirements of solving a problem as its input grows.,,,
+correlation,7790,academic,A measure of association between variables.,,,
+createapp,7760,developer,Create a Vue application instance.,JavaScript,Vue,api
+createContext,7850,developer,Create a React context shared by descendant components.,JavaScript,React,api
+createRoot,7800,developer,Create a React root for rendering into a DOM container.,JavaScript,React,api
+createElement,7560,developer,Create a React element with a type and props.,JavaScript,React,api
+dataclass,7870,developer,Generate common methods from annotated class fields.,Python,dataclasses,api
+dataframe,8550,developer,A two-dimensional labeled table in pandas.,Python,pandas,api
+dataset,8580,academic,A collection of observations organized for analysis.,,,
+database,8900,developer,An organized collection of data managed for querying and updates.,SQL,,terminology
+datatype,6700,developer,A classification defining the values an expression can hold.,SQL,,terminology
+data,9330,general,Recorded information used to answer a question.,,,
+debug,7510,developer,Find the cause of unexpected program behavior.,,,terminology
+decorator,7420,developer,A callable that wraps or transforms a definition.,Python,,terminology
+deviation,6580,academic,The difference between an observation and a reference value.,,,
+derivative,7860,academic,The instantaneous rate of change of a function.,,,
+dictionary,8320,general,A reference that records words and their meanings.,,,
+dict,8260,developer,Create a dictionary mapping keys to values.,Python,,terminology
+distinct,7430,developer,Remove duplicate rows from a query result.,SQL,,terminology
+distribution,7510,academic,A description of how observations or probabilities are spread.,,,
+effectscope,6020,developer,Group Vue reactive effects for coordinated disposal.,JavaScript,Vue,api
+enumerate,7690,developer,Pair each item in an iterable with a running index.,Python,,terminology
+entropy,7540,academic,A measure of uncertainty or dispersal in a system.,,,
+equilibrium,7280,academic,A state with balanced influences and no net change.,,,
+experiment,8300,academic,A controlled procedure used to investigate a question.,,,
+express,8210,developer,A web application framework for Node.js.,JavaScript,Express,api
+export,7980,developer,Expose a module binding for import by other modules.,JavaScript,,terminology
+fastapi,8240,developer,A framework for building typed HTTP APIs in Python.,Python,FastAPI,api
+fetch,8580,developer,Send a request and receive a promise for its response.,JavaScript,Fetch API,api
+filter,8340,developer,Construct an iterator containing items that pass a predicate.,Python,,terminology
+float,7400,developer,Convert a number or string to floating point.,Python,,terminology
+flask,7650,developer,A lightweight Python web framework.,Python,Flask,api
+foreach,7400,developer,Run a callback once for each element of an array.,JavaScript,,terminology
+frequency,8120,academic,The number of occurrences in a defined interval or sample.,,,
+function,8610,developer,Declare a callable block of JavaScript code.,JavaScript,,terminology
+functional,6950,academic,Describes a mapping from functions to scalar values.,,,
+gradient,8020,academic,A vector giving the direction and rate of steepest increase.,,,
+groupby,7830,developer,Split tabular data into groups for aggregation or transformation.,Python,pandas,api
+hashmap,7550,developer,A map implementation using a hash table.,Java,,terminology
+hypothesis,8190,academic,A testable proposed explanation for an observation.,,,
+import,8690,developer,Make names from a module available in the current scope.,Python,,terminology
+index,8520,developer,A data structure that speeds up lookups on stored records.,SQL,,terminology
+inference,7820,academic,Drawing a conclusion from evidence under stated assumptions.,,,
+integral,7440,academic,A mathematical operation that accumulates quantities over a domain.,,,
+interface,8170,developer,Describe the shape of a value using named properties and methods.,TypeScript,,terminology
+iterator,7580,developer,An object that provides successive items in a sequence.,Python,,terminology
+join,8170,developer,Combine related rows from two or more tables.,SQL,,terminology
+json,8330,developer,A text format for exchanging structured data.,,,terminology
+jsonify,6890,developer,Create a JSON response from Python values.,Python,Flask,api
+lambda,7900,developer,Create an anonymous function from a single expression.,Python,,terminology
+latency,7490,academic,The elapsed time between an event and its observable response.,,,
+len,7760,developer,Return the number of items in a collection.,Python,,terminology
+linear,7550,academic,Describes a transformation preserving addition and scalar multiplication.,,,
+linear_search,6280,developer,Find matches by checking entries one at a time.,,,terminology
+list,8220,developer,Build a mutable sequence from an iterable.,Python,,terminology
+map,8510,developer,Apply a callable to each item in one or more iterables.,Python,,terminology
+matmul,6980,developer,Compute the matrix product of two arrays.,Python,NumPy,api
+matrix,8210,academic,A rectangular arrangement of values in rows and columns.,,,
+mean,7860,academic,The sum of the observations divided by their count.,,,
+median,7760,academic,The middle value of an ordered collection of observations.,,,
+methodology,7180,academic,A systematic framework for conducting an investigation.,,,
+model,8720,academic,A representation used to explain or predict a system’s behavior.,,,
+module,8010,developer,A unit of Python code with a namespace of its own.,Python,,terminology
+node,8450,developer,An individual element in a tree or graph.,,,terminology
+nonlocal,6270,developer,Bind a name to a variable in an enclosing function scope.,Python,,terminology
+normalize,7150,academic,Express values on a shared scale using a defined transformation.,,,
+observable,6870,developer,A stream of values that can be consumed by subscribers.,TypeScript,RxJS,api
+onmounted,6850,developer,Register a Vue callback to run after its component mounts.,JavaScript,Vue,api
+optimization,8140,academic,Find the best feasible solution under a stated objective.,,,
+optional,7140,developer,A Java container that may hold a single non-null value.,Java,,terminology
+parameter,7860,academic,A quantity that specifies an aspect of a model.,,,
+parse,7710,developer,Analyze structured text according to a grammar.,,,terminology
+path,7860,developer,Represent filesystem paths as objects.,Python,pathlib,api
+pipeline,7670,developer,A sequence of operations that transforms or transports data.,,,terminology
+population,7570,academic,The full set of units under investigation.,,,
+precision,7870,academic,The fraction of predicted positives that are correct.,,,
+prediction,7570,academic,An estimate of an unknown outcome based on evidence or a model.,,,
+prefix,8090,developer,An initial sequence of characters shared by matching strings.,,,terminology
+print,8660,developer,Write objects to a text stream.,Python,,terminology
+probability,8370,academic,A numerical measure of how likely an event is.,,,
+promise,7940,developer,Represent the future result of an asynchronous operation.,JavaScript,,terminology
+property,7630,developer,Expose a method through attribute access.,Python,,terminology
+protocol,7320,developer,Define a structural interface for static type checking.,Python,typing,api
+proxy,7300,developer,Intercept operations on a target object with a handler.,JavaScript,,terminology
+python,9040,developer,A programming language with dynamic typing.,Python,,terminology
+query,8840,developer,A request that retrieves or manipulates stored data.,SQL,,terminology
+queryselector,8030,developer,Retrieve the first DOM element matching a CSS selector.,JavaScript,Web API,api
+queryselectorall,7850,developer,Retrieve every DOM element matching a CSS selector.,JavaScript,Web API,api
+queue,7680,developer,A first-in first-out collection.,Python,queue,api
+quantile,7660,academic,A cut point that divides ordered data by cumulative proportion.,,,
+sample,8020,academic,A subset of a population selected for observation.,,,
+schema,8030,developer,A description of the structure of data.,SQL,,terminology
+simulation,7530,academic,A model-based imitation of a process for experimentation.,,,
+sort,7900,developer,Order a list in place.,Python,,terminology
+sorted,7680,developer,Return a new sorted list from an iterable.,Python,,terminology
+standard,7550,general,A reference level or agreed way of doing something.,,,
+statistics,8270,academic,The study of collecting and interpreting data.,,,
+stream,7550,developer,A sequence of Java elements supporting aggregate operations.,Java,,terminology
+string,8170,developer,A sequence of characters represented as text.,TypeScript,,terminology
+sum,7530,developer,Add the items of an iterable.,Python,,terminology
+syntax,7110,developer,The grammar that determines valid source-code structure.,,,terminology
+tensor,7650,academic,A mathematical object that generalizes scalars and vectors.,,,
+theorem,7750,academic,A mathematical statement established by proof.,,,
+theory,8130,academic,A framework that explains observations and yields predictions.,,,
+thread,7080,developer,An independently scheduled sequence of instructions.,Java,,terminology
+transaction,7840,developer,A collection of database operations committed as a unit.,SQL,,terminology
+transform,7570,academic,Apply a mathematical mapping to a quantity or domain.,,,
+traversal,7140,developer,Visit nodes in a data structure following a defined order.,,,terminology
+trie,8010,developer,A tree that indexes strings by their shared prefixes.,,,terminology
+tuple,7600,developer,Create an immutable sequence of objects.,Python,,terminology
+type,7960,developer,Inspect an object’s type or create a new type.,Python,,terminology
+uncertainty,7310,academic,A measure of doubt associated with an estimate.,,,
+union,7780,developer,Combine compatible result sets and remove duplicate rows.,SQL,,terminology
+useCallback,7630,developer,Cache a function definition between renders.,JavaScript,React,hook
+useContext,7820,developer,Read and subscribe to the nearest matching React context.,JavaScript,React,hook
+useEffect,8450,developer,Synchronize a React component with an external system.,JavaScript,React,hook
+useMemo,7910,developer,Cache the result of a calculation between renders.,JavaScript,React,hook
+useReducer,7780,developer,Manage state transitions using a reducer function.,JavaScript,React,hook
+useRef,8120,developer,Store a mutable value that persists between renders.,JavaScript,React,hook
+useState,8530,developer,Add local state to a React function component.,JavaScript,React,hook
+variable,7900,academic,A named quantity whose value can change.,,,
+variance,7640,academic,The average squared deviation from the mean of a distribution.,,,
+vector,7830,academic,An element of a vector space.,,,
+view,7460,developer,A stored query presented as a virtual table.,SQL,,terminology
+watch,7370,developer,Run a Vue callback when a reactive source changes.,JavaScript,Vue,api
+where,8200,developer,Restrict database results using a condition.,SQL,,terminology
+with,8450,developer,Manage entry and exit actions for a context manager.,Python,,terminology
+yield,7470,developer,Produce a value and suspend a Python generator.,Python,,terminology
+zip,7320,developer,Iterate over multiple iterables in parallel.,Python,,terminology

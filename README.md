@@ -123,4 +123,3 @@ The Index links the Archive (prefix search), Terminal (symbol lookup), Machine (
 In the Machine, each keycap represents a backend event. Scrub the timeline to inspect the current node. The child selector shows a bounded sample of actual outgoing edges and their matching-word counts. Selecting a child starts a lookup for that prefix.
 
 In the Arena, configure an equivalent workload and run the benchmark. The replay uses one linear clock scaled so the longest measured median takes 3.2 seconds on screen. Scrubbing changes the replay position only. Medians within 5% are described as close; this display tolerance is not a statistical significance test. Reduced-motion users start with the measured finish state.
-
