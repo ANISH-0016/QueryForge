@@ -105,14 +105,8 @@ npm run build
 
 Playwright starts the API and Vite or reuses running development services. Activate the backend virtual environment first or set `QUERYFORGE_PYTHON` to its interpreter. Set `PLAYWRIGHT_CHANNEL=chrome` to use installed Google Chrome. The tests exercise the actual CSV, API, browser storage, keyboard interactions, filters, replay controls, benchmarks and small-screen navigation.
 
-## Deploy to Render and Vercel
 
-1. Push this monorepo to a Git provider available to both hosting accounts.
-2. In Render, create a Blueprint from the repository using the root [render.yaml](render.yaml). Set `CORS_ORIGINS` to the intended frontend origin. The service installs `backend/requirements.txt`, starts Uvicorn on Render's assigned port, and serves the bundled CSV. Verify `/api/health` and `/api/stats` on its HTTPS origin. [Render FastAPI guide](https://render.com/docs/deploy-fastapi)
-3. In Vercel, import the same repository, select **frontend** as the root directory, and set `VITE_API_BASE_URL` to the HTTPS origin of the Render API without an `/api` suffix. Build with `npm run build` and serve `dist`. The included [Vercel configuration](frontend/vercel.json) supports direct navigation to every route. Redeploy after changing a Vite environment variable. [Vercel Vite guide](https://vercel.com/docs/frameworks/frontend/vite)
-4. Set Render's `CORS_ORIGINS` to the exact deployed Vercel origin. Additional authorized origins can be comma-separated. Open the deployed Studio, search for `re`, and run a benchmark to verify the connection.
 
-[Backend environment example](backend/.env.example) · [Frontend environment example](frontend/.env.example)
 
 Phase 1 adds 42,486 Princeton WordNet 3.0 lemmas from the [NLTK archive](https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/wordnet.zip). The build selects by tagged sense counts and breaks selection ties by a stable hash. Their synthetic popularity is capped at 6,500 using 100 + 700 × log(1 + count), rounded. See the bundled WordNet license in the data directory. Offline regeneration also requires the verified wordnet.zip archive. Identifier display labels preserve curated casing. Pipe-separated tags support developer category filters.
 
